@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>منصة توثيق الشهادات / Certificate Service</title>
+  <style>
+    :root{--accent:#0b63a8;--bg:#f7f9fc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, sans-serif;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,#ffffffcc, #eaf3fb);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-weight:700}
+    nav a{margin-left:12px;text-decoration:none;color:#0b3b5a;font-weight:600}
+    .lang-toggle{display:flex;gap:6px}
+    main{max-width:1100px;margin:22px auto;padding:0 16px}
+    .hero{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(11,99,160,0.06);display:flex;gap:20px;align-items:center}
+    .hero .left{flex:1}
+    .hero h1{margin:0 0 8px 0}
+    .hero p{margin:0;color:#334}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 14px rgba(15,30,45,0.04)}
+    h2{margin:0 0 10px}
+    form{display:grid;gap:10px}
+    input,select,textarea{padding:10px;border-radius:8px;border:1px solid #d6e6f5}
+    .row{display:flex;gap:10px}
+    footer{margin:24px 0;padding:18px;text-align:center;color:#445}
+    :root[dir="rtl"] body{direction:rtl}
+    .hidden{display:none}
+    small{color:#667}
+    @media (max-width:640px){.hero{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CS</div>
+      <div>
+        <div id="site-title">منصة توثيق الشهادات</div>
+        <small id="site-sub">استخراج وتوثيق الشهادات الجامعية والثانوية والتدريبية</small>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="left">
+        <h1>منصة توثيق الشهادات</h1>
+        <p>نساعدك على تقديم طلبات استخراج وتوثيق الشهادات إلكترونيًا بسهولة وسرعة.</p>
+        <a class="btn" href="#apply">قدّم طلبك الآن</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> منصة توثيق الشهادات — جميع الحقوق محفوظة</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
